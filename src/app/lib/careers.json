@@ -1,0 +1,68 @@
+
+{
+  "totalCareers": 200,
+  "categories": [
+    {
+      "categoryName": "Technology",
+      "careers": [
+        { "id": "tech_001", "name": "Data Analyst", "overview": "Analyzes data trends to help businesses make strategic decisions.", "difficulty": "Medium", "salaryIndia": "₹4L - ₹12L", "salaryGlobal": "$60k - $120k", "futureScopeScore": 8.5 },
+        { "id": "tech_002", "name": "AI Prompt Engineer", "overview": "Optimizes AI model inputs for high-quality generative results.", "difficulty": "Medium", "salaryIndia": "₹6L - ₹25L", "salaryGlobal": "$80k - $250k", "futureScopeScore": 9.5 },
+        { "id": "tech_003", "name": "Cybersecurity Specialist", "overview": "Protects networks and systems from digital attacks and breaches.", "difficulty": "High", "salaryIndia": "₹5L - ₹20L", "salaryGlobal": "$90k - $160k", "futureScopeScore": 9.2 },
+        { "id": "tech_004", "name": "Full Stack Developer", "overview": "Handles both front-end and back-end web development.", "difficulty": "Medium", "salaryIndia": "₹5L - ₹18L", "salaryGlobal": "$75k - $150k", "futureScopeScore": 8.9 },
+        { "id": "tech_005", "name": "Cloud Architect", "overview": "Designs and manages enterprise cloud computing strategies.", "difficulty": "High", "salaryIndia": "₹15L - ₹45L", "salaryGlobal": "$130k - $220k", "futureScopeScore": 9.4 },
+        { "id": "tech_006", "name": "DevOps Engineer", "overview": "Bridges the gap between development and operations for faster delivery.", "difficulty": "High", "salaryIndia": "₹8L - ₹28L", "salaryGlobal": "$100k - $180k", "futureScopeScore": 9.3 },
+        { "id": "tech_007", "name": "Blockchain Developer", "overview": "Builds decentralized applications and smart contracts.", "difficulty": "High", "salaryIndia": "₹10L - ₹35L", "salaryGlobal": "$120k - $250k", "futureScopeScore": 8.8 },
+        { "id": "tech_008", "name": "Machine Learning Engineer", "overview": "Develops AI algorithms that learn and make predictions from data.", "difficulty": "High", "salaryIndia": "₹10L - ₹40L", "salaryGlobal": "$140k - $250k", "futureScopeScore": 9.6 },
+        { "id": "tech_009", "name": "Mobile App Developer", "overview": "Creates applications for iOS and Android platforms.", "difficulty": "Medium", "salaryIndia": "₹4L - ₹18L", "salaryGlobal": "$80k - $160k", "futureScopeScore": 8.7 },
+        { "id": "tech_010", "name": "Software Quality Assurance", "overview": "Tests software to ensure it meets quality and safety standards.", "difficulty": "Low", "salaryIndia": "₹3L - ₹10L", "salaryGlobal": "$50k - $110k", "futureScopeScore": 8.2 },
+        { "id": "tech_011", "name": "Database Administrator", "overview": "Manages and secures complex database environments.", "difficulty": "Medium", "salaryIndia": "₹5L - ₹15L", "salaryGlobal": "$70k - $130k", "futureScopeScore": 8.4 },
+        { "id": "tech_012", "name": "IoT Architect", "overview": "Designs systems of interconnected smart devices.", "difficulty": "High", "salaryIndia": "₹12L - ₹35L", "salaryGlobal": "$110k - $190k", "futureScopeScore": 9.0 },
+        { "id": "tech_013", "name": "Game Developer", "overview": "Programs and builds interactive video game experiences.", "difficulty": "Medium", "salaryIndia": "₹4L - ₹18L", "salaryGlobal": "$60k - $140k", "futureScopeScore": 8.6 },
+        { "id": "tech_014", "name": "AR/VR Developer", "overview": "Creates immersive augmented and virtual reality experiences.", "difficulty": "High", "salaryIndia": "₹8L - ₹25L", "salaryGlobal": "$90k - $180k", "futureScopeScore": 9.1 },
+        { "id": "tech_015", "name": "SRE (Site Reliability Engineer)", "overview": "Applies software engineering to operations for system stability.", "difficulty": "High", "salaryIndia": "₹15L - ₹40L", "salaryGlobal": "$130k - $240k", "futureScopeScore": 9.4 }
+      ]
+    },
+    {
+      "categoryName": "Healthcare",
+      "careers": [
+        { "id": "health_001", "name": "Medical Scientist", "overview": "Conducts research to improve overall human health.", "difficulty": "High", "salaryIndia": "₹6L - ₹15L", "salaryGlobal": "$80k - $140k", "futureScopeScore": 9.0 },
+        { "id": "health_002", "name": "Biomedical Engineer", "overview": "Designs medical equipment and software solutions.", "difficulty": "High", "salaryIndia": "₹4L - ₹12L", "salaryGlobal": "$70k - $130k", "futureScopeScore": 8.7 },
+        { "id": "health_003", "name": "Nurse Practitioner", "overview": "Provides advanced clinical care and diagnostic services.", "difficulty": "Medium", "salaryIndia": "₹3L - ₹10L", "salaryGlobal": "$90k - $150k", "futureScopeScore": 9.5 },
+        { "id": "health_004", "name": "Health Informatics Specialist", "overview": "Manages medical data and health information systems.", "difficulty": "Medium", "salaryIndia": "₹5L - ₹12L", "salaryGlobal": "$60k - $110k", "futureScopeScore": 8.9 },
+        { "id": "health_005", "name": "Physical Therapist", "overview": "Helps patients recover physical movement and manage pain.", "difficulty": "Medium", "salaryIndia": "₹3L - ₹8L", "salaryGlobal": "$70k - $100k", "futureScopeScore": 9.1 },
+        { "id": "health_006", "name": "Epidemiologist", "overview": "Studies the patterns and causes of diseases in populations.", "difficulty": "High", "salaryIndia": "₹6L - ₹18L", "salaryGlobal": "$75k - $130k", "futureScopeScore": 8.8 },
+        { "id": "health_007", "name": "Genetic Counselor", "overview": "Advises families on genetic conditions and risks.", "difficulty": "High", "salaryIndia": "₹5L - ₹12L", "salaryGlobal": "$80k - $120k", "futureScopeScore": 9.2 },
+        { "id": "health_008", "name": "Pharmacist", "overview": "Dispenses medications and provides health advice to patients.", "difficulty": "Medium", "salaryIndia": "₹3L - ₹9L", "salaryGlobal": "$110k - $140k", "futureScopeScore": 8.5 }
+      ]
+    },
+    {
+      "categoryName": "Finance",
+      "careers": [
+        { "id": "fin_001", "name": "Investment Banker", "overview": "Assists companies in raising capital and financial strategy.", "difficulty": "High", "salaryIndia": "₹10L - ₹50L", "salaryGlobal": "$120k - $400k+", "futureScopeScore": 8.0 },
+        { "id": "fin_002", "name": "Quantitative Analyst", "overview": "Uses math to solve complex financial and risk problems.", "difficulty": "Very High", "salaryIndia": "₹12L - ₹40L", "salaryGlobal": "$150k - $300k", "futureScopeScore": 8.8 },
+        { "id": "fin_003", "name": "Financial Planner", "overview": "Helps individuals manage investments and long-term goals.", "difficulty": "Medium", "salaryIndia": "₹4L - ₹15L", "salaryGlobal": "$60k - $130k", "futureScopeScore": 8.6 },
+        { "id": "fin_004", "name": "Risk Manager", "overview": "Identifies and mitigates financial risks for organizations.", "difficulty": "High", "salaryIndia": "₹8L - ₹25L", "salaryGlobal": "$90k - $180k", "futureScopeScore": 8.9 },
+        { "id": "fin_005", "name": "Actuary", "overview": "Analyzes financial costs of risk and uncertainty using math.", "difficulty": "High", "salaryIndia": "₹10L - ₹35L", "salaryGlobal": "$100k - $190k", "futureScopeScore": 9.2 }
+      ]
+    },
+    {
+      "categoryName": "Creative",
+      "careers": [
+        { "id": "cre_001", "name": "UX/UI Designer", "overview": "Designs visual and functional aspects of digital products.", "difficulty": "Medium", "salaryIndia": "₹5L - ₹18L", "salaryGlobal": "$70k - $140k", "futureScopeScore": 8.8 },
+        { "id": "cre_002", "name": "Game Designer", "overview": "Defines core mechanics, story, and characters for games.", "difficulty": "High", "salaryIndia": "₹4L - ₹15L", "salaryGlobal": "$60k - $130k", "futureScopeScore": 8.5 },
+        { "id": "cre_003", "name": "Motion Graphics Artist", "overview": "Creates animated visual content for various digital media.", "difficulty": "Medium", "salaryIndia": "₹4L - ₹12L", "salaryGlobal": "$50k - $110k", "futureScopeScore": 8.4 },
+        { "id": "cre_004", "name": "Content Strategist", "overview": "Plans and manages digital content for brand growth.", "difficulty": "Low", "salaryIndia": "₹4L - ₹12L", "salaryGlobal": "$60k - $120k", "futureScopeScore": 8.7 },
+        { "id": "cre_005", "name": "Industrial Designer", "overview": "Designs manufactured products for utility and aesthetics.", "difficulty": "Medium", "salaryIndia": "₹4L - ₹14L", "salaryGlobal": "$65k - $110k", "futureScopeScore": 8.1 }
+      ]
+    },
+    {
+      "categoryName": "Management",
+      "careers": [
+        { "id": "mgmt_001", "name": "Product Manager", "overview": "Oversees the development and lifecycle of digital products.", "difficulty": "Medium", "salaryIndia": "₹12L - ₹35L", "salaryGlobal": "$110k - $190k", "futureScopeScore": 9.1 },
+        { "id": "mgmt_002", "name": "Marketing Manager", "overview": "Leads marketing campaigns and brand development strategies.", "difficulty": "Medium", "salaryIndia": "₹6L - ₹22L", "salaryGlobal": "$80k - $150k", "futureScopeScore": 8.6 },
+        { "id": "mgmt_003", "name": "HR Specialist", "overview": "Manages recruitment, employee relations, and benefits.", "difficulty": "Low", "salaryIndia": "₹3L - ₹12L", "salaryGlobal": "$50k - $100k", "futureScopeScore": 8.2 },
+        { "id": "mgmt_004", "name": "Operations Manager", "overview": "Optimizes internal processes for organizational efficiency.", "difficulty": "Medium", "salaryIndia": "₹8L - ₹25L", "salaryGlobal": "$75k - $140k", "futureScopeScore": 8.5 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Futuristic tech abstract background",
+      "imageUrl": "https://picsum.photos/seed/gradnova/1200/600",
+      "imageHint": "tech background"
+    },
+    {
+      "id": "career-search",
+      "description": "Illustration of career paths",
+      "imageUrl": "https://picsum.photos/seed/careers/600/400",
+      "imageHint": "career choice"
+    },
+    {
+      "id": "app-logo",
+      "description": "GradNova AI cosmic graduation cap logo with shooting star",
+      "imageUrl": "https://picsum.photos/seed/gradnova-logo/400/400",
+      "imageHint": "graduation cap"
+    }
+  ]
+}

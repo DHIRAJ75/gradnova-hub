@@ -1,0 +1,35 @@
+
+{
+  "instantAnswers": [
+    {
+      "keywords": ["sgpa", "cgpa", "calculate", "grades", "percentage"],
+      "response": "You can calculate your SGPA and CGPA instantly using our Academic Calculators! It supports O-F grade points and provides strategic feedback on your performance. You can find it in the 'Calculators' section of the sidebar.",
+      "action": { "label": "Open Calculators", "href": "/calculators" }
+    },
+    {
+      "keywords": ["resume", "cv", "job", "application", "bullet points"],
+      "response": "Our AI Resume Assistant is perfect for that! It generates professional summaries, key skills, and impactful bullet points tailored to your target career. Head over to the 'Resume' section to get started.",
+      "action": { "label": "Build Resume", "href": "/resume" }
+    },
+    {
+      "keywords": ["career", "jobs", "future", "trends", "market", "salary"],
+      "response": "To see the 5-year outlook and high-demand roles, check out our Career Trends page. We also have a Career Explorer with 200+ detailed paths and salary data for India and global markets.",
+      "action": { "label": "Explore Careers", "href": "/careers" }
+    },
+    {
+      "keywords": ["interview", "questions", "practice", "mock"],
+      "response": "We have a comprehensive Interview Question Bank with 25+ real-world questions for every major career path. You can practice in 'Focus Mode' with NOVA's strategic insights. Check it out in the 'Interview' section.",
+      "action": { "label": "Practice Interviews", "href": "/interview" }
+    },
+    {
+      "keywords": ["hello", "hi", "who are you", "what can you do", "nova"],
+      "response": "I am NOVA, your elite academic and career intelligence assistant! I can help you with career roadmaps, resume building, interview prep, grade calculations, and market trend analysis. How can I guide you today?",
+      "action": null
+    },
+    {
+      "keywords": ["roadmap", "steps", "guide", "learn"],
+      "response": "I can generate a personalized, step-by-step career roadmap for you! Just head to the 'Roadmap' section, select your target career, and I'll map out the skills, tools, and certifications you need.",
+      "action": { "label": "Generate Roadmap", "href": "/roadmap" }
+    }
+  ]
+}
